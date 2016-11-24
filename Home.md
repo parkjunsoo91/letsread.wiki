@@ -15,5 +15,5 @@ viewer.html 에서 해당 코드는 viewer.js 를 include 한다.
 ```
 class 는 style 을 일괄적으로 적용시키기 위한 묶음이다. 
 title 은 마우스오버를 했을시 뜨는 텍스트다.
-tableindex 는?
+tabindex 는 tab했을때 넘어가는 순서를 나타낸다.
 data-l10n-id 는?
