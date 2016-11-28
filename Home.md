@@ -11,6 +11,12 @@
 
 ---
 
+### pdf.js/src/core/annotation.js
+
+* annotation 모듈이 놀랍게도 존재(어불성설)
+
+---
+
 viewer.html 에서 해당 코드는 viewer.js 를 include 한다.
 ```
 <script src="viewer.js"></script> 
