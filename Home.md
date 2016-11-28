@@ -38,6 +38,7 @@ data-l10n-id 는 custom attribute 이며, external/webL10n/l10n.js 의 getL10nAt
   * properties를 data object를 통해 expose
     * data.id
     * data.subtype
+      * Link, Text, Highlight, ...
     * data.annotationFlags // Unsigned 32-bit integer specifying annotation characteristics
     * data.rect 
     * data.color
