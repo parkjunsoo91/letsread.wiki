@@ -61,3 +61,6 @@ data-l10n-id 는 custom attribute 이며, external/webL10n/l10n.js 의 getL10nAt
     * ...
   * AnnotationFieldFlag
   * AnnotationBorderStyleType 
+* 일반 util
+  * inherit(sub, base, prototype) 함수
+    * sub에 base의 prototype을 inherit 함 (javascript의 개념)
