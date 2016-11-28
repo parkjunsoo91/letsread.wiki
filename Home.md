@@ -14,6 +14,9 @@
 ### pdf.js/src/core/annotation.js
 
 * annotation 모듈이 놀랍게도 존재(어불성설)
+* function AnnotationFactory() 함수 존재
+* AnnotationFactory.create(xref, ref, pdfManager, uniquePrefix, idCounters) --> Annotation 오브젝트를 리턴
+* Annotation 오프젝트는
 
 ---
 
