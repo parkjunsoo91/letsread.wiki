@@ -35,5 +35,13 @@ data-l10n-id 는 custom attribute 이며, external/webL10n/l10n.js 의 getL10nAt
 * AnnotationFactory
   * AnnotationFactory.create(xref, ref, pdfManager, uniquePrefix, idCounters) --> Annotation 오브젝트를 리턴
 * Annotation 
+  * data.id
+  * data.subtype
+  * data.annotationFlags
+  * data.rect
+  * data.color
+  * data.borderStyle
+  * data.hasAppearance
+
 
 ---
