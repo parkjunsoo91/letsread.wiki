@@ -26,7 +26,7 @@ data-l10n-id 는 custom attribute 이며, external/webL10n/l10n.js 의 getL10nAt
 
 ---
 
-### pdf.js/src/core/annotation.js
+### pdf.js/src/core/annotation.js "주석 정의하기"
 
 * annotation 모듈이 놀랍게도 존재(어불성설)
   * AnnotationFactory() 함수
@@ -42,9 +42,22 @@ data-l10n-id 는 custom attribute 이며, external/webL10n/l10n.js 의 getL10nAt
     * data.rect 
     * data.color
     * data.borderStyle
-* HighlightAnnotation
-
     * data.hasAppearance
-
+* HighlightAnnotation
+ 
 
 ---
+
+### pdf.js/src/shared/util.js
+* 각종 공유 변수 및 함수 등이 저장됨
+* annotation 관련
+  * AnnotationType 
+    * TEXT: 1
+    * HIGHLIGHT: 9
+    * ...
+  * AnnotationFlag
+    * INVISIBLE: 0x01
+    * HIDDEN: 0x02
+    * ...
+  * AnnotationFieldFlag
+  * AnnotationBorderStyleType 
